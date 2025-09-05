@@ -18,30 +18,37 @@ const Examlpe4 = () => {
   };
 
   const primeNumber = (num) => {
-    const sqrt = Math.floor(Math.sqrt(num));
-    for (let i = 2; i <= sqrt; i++) {
-      if (num % i === 0) {
-        return false;
+    if (num > 1) {
+      const sqrt = Math.floor(Math.sqrt(num));
+      for (let i = 2; i <= sqrt; i++) {
+        if (num % i === 0) {
+          return false;
+        }
       }
+      return true;
+    } else {
+      console.log("1은 제외야~");
     }
-    return true;
   };
   console.log(primeNumber(11));
 
   const title = "이 숫자가 소수가 맞더냐?";
-  const solution = "ex 16 -> 1,16 2,8 4,4 -> 딱 자신의 제곱근 까지만 나누어서 나머지가 0이면 소수가 아니죠";
+  const solution =
+    "ex 16 -> 1,16 2,8 4,4 -> 딱 자신의 제곱근 까지만 나누어서 나머지가 0이면 소수가 아니죠";
   const description = ` 
     const primeNumber = (num) => {
-    const sqrt = Math.floor(Math.sqrt(num));
-    for (let i = 2; i <= sqrt; i++) {
-      if (num % i === 0) {
-        return false;
+    if (num > 1) {
+      const sqrt = Math.floor(Math.sqrt(num));
+      for (let i = 2; i <= sqrt; i++) {
+        if (num % i === 0) {
+          return false;
+        }
       }
+      return true;
+    }else{
+      console.log("1은 제외야~")
     }
-    return true;
-      console.log(primeNumber(11));};`
-
-
+  };`;
 
   return (
     <div className="flex flex-col justify-center items-center">
