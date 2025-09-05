@@ -27,7 +27,7 @@ const Examlpe2 = () => {
   console.log(oddNumber(100));
 
   const title = "입력한 숫자 중 홀수는?";
-  const solution = "설명 중입니다~";
+  const solution = "숫자를 2로 나눈 나머지가 0이 아니면? 소수겠죠~";
   const description = `
   const oddNumber = (num) => {
     let oddList = [];

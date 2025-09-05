@@ -21,7 +21,6 @@ const Examlpe4 = () => {
     const sqrt = Math.floor(Math.sqrt(num));
     for (let i = 2; i <= sqrt; i++) {
       if (num % i === 0) {
-        console.log("false");
         return false;
       }
     }
@@ -30,18 +29,19 @@ const Examlpe4 = () => {
   console.log(primeNumber(11));
 
   const title = "이 숫자가 소수가 맞더냐?";
-  const solution = "설명 중입니다~";
-  const description = `const primeNumber = (num) => {
+  const solution = "ex 16 -> 1,16 2,8 4,4 -> 딱 자신의 제곱근 까지만 나누어서 나머지가 0이면 소수가 아니죠";
+  const description = ` 
+    const primeNumber = (num) => {
     const sqrt = Math.floor(Math.sqrt(num));
     for (let i = 2; i <= sqrt; i++) {
       if (num % i === 0) {
-        console.log("false");
         return false;
       }
     }
     return true;
-  };
-  console.log(primeNumber(11));`;
+      console.log(primeNumber(11));};`
+
+
 
   return (
     <div className="flex flex-col justify-center items-center">
@@ -62,7 +62,7 @@ const Examlpe4 = () => {
       </div>
       {result !== null && (
         <div className="mt-4 text-lg font-semibold max-w-[300px]">
-          결과 :{result}
+          결과 : {result}
         </div>
       )}
     </div>

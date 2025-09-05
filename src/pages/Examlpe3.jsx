@@ -37,7 +37,7 @@ const Examlpe3 = () => {
   Tsntsn(50);
 
   const title = "99단을 하자 99단을 하자";
-  const solution = "설명 중입니다~";
+  const solution = "10으로 나눈 나머지가3,6,9면 일의 자리가 3,6,9 라는 뜻 추가로 10으로 나눈 몫의 정수값이 3,6,9라면 십의 자리가 3,6,9라는 뜻";
   const description = `const Tsntsn = (num) => {
     for (let i = 1; i < num + 1; i++) {
       let text = "";
